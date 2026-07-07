@@ -1,24 +1,28 @@
-# to-do-projet
+# To-Do List Application
 
-This template should help get you started developing with Vue 3 in Vite.
+Une application de gestion de tâches (To-Do List) simple et efficace, développée avec **Vue.js 3** et stylisée avec **Bootstrap**.
 
-## Recommended IDE Setup
+## 🚀 Fonctionnalités
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- **Ajout de tâches** : Saisie et création rapide de nouvelles actions à réaliser.
+- **Suppression de tâches** : Possibilité de retirer une tâche de la liste en un clic.
+- **Persistance des données** : Intégration du **LocalStorage** pour conserver vos tâches même après le rechargement de la page.
+- **Interface responsive** : Design sombre et épuré propulsé par Bootstrap.
 
-## Recommended Browser Setup
+## 🛠️ Technologies utilisées
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- **Vue.js 3** (Options API / Architecture par composants)
+- **Vite** (Outil de build rapide)
+- **Bootstrap** (Pour la mise en page et les styles CSS)
+- **HTML5 / CSS3 / JavaScript**
 
-## Customize configuration
+## 💻 Installation et démarrage local
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Suivez ces étapes pour lancer le projet sur votre machine :
 
+1. **Cloner le dépôt :**
+   ```bash
+   git clone [https://github.com/gonzalezamine3-design/Vue-todo-list.git](https://github.com/gonzalezamine3-design/Vue-todo-list.git)
 ## Project Setup
 
 ```sh
