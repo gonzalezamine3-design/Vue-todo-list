@@ -6,7 +6,6 @@ Une application de gestion de tâches (To-Do List) simple et efficace, développ
 
 - **Ajout de tâches** : Saisie et création rapide de nouvelles actions à réaliser.
 - **Suppression de tâches** : Possibilité de retirer une tâche de la liste en un clic.
-- **Persistance des données** : Intégration du **LocalStorage** pour conserver vos tâches même après le rechargement de la page.
 - **Interface responsive** : Design sombre et épuré propulsé par Bootstrap.
 
 ## 🛠️ Technologies utilisées
